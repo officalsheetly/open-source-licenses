@@ -601,7 +601,7 @@ Where a package offers a choice (for example `MIT OR GPL-3.0-or-later` for JSZip
 | [regjsparser](https://github.com/jviereck/regjsparser) | 0.13.2 | [BSD-2-Clause](licenses/regjsparser@0.13.2.txt) | Copyright (c) Julian Viereck and Contributors, All Rights Reserved |  |
 | [require-directory](https://github.com/troygoode/node-require-directory) | 2.1.1 | [MIT](licenses/require-directory@2.1.1.txt) | Copyright (c) 2011 Troy Goode <troygoode@gmail.com> |  |
 | [require-from-string](https://github.com/floatdrop/require-from-string) | 2.0.2 | [MIT](licenses/require-from-string@2.0.2.txt) | Copyright (c) Vsevolod Strukchinsky <floatdrop@gmail.com> (github.com/floatdrop) |  |
-| [resolve](ssh://github.com/browserify/resolve) | 1.22.12 | [MIT](licenses/resolve@1.22.12.txt) | Copyright (c) 2012 James Halliday |  |
+| [resolve](https://github.com/browserify/resolve) | 1.22.12 | [MIT](licenses/resolve@1.22.12.txt) | Copyright (c) 2012 James Halliday |  |
 | [resolve-from](https://github.com/sindresorhus/resolve-from) | 5.0.0 | [MIT](licenses/resolve-from@5.0.0.txt) | Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (sindresorhus.com) |  |
 | [resolve-workspace-root](https://github.com/byCedric/resolve-workspace-root) | 2.0.1 | [MIT](licenses/resolve-workspace-root@2.0.1.txt) | Copyright (c) 2024-present Cedric van Putten <me@cedric.dev> |  |
 | [restore-cursor](https://github.com/sindresorhus/restore-cursor) | 2.0.0 | [MIT](licenses/restore-cursor@2.0.0.txt) | Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (sindresorhus.com) |  |

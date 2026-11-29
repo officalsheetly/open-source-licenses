@@ -8479,7 +8479,7 @@
   "copyright": [
    "Copyright (c) 2012 James Halliday"
   ],
-  "repository": "ssh://github.com/browserify/resolve",
+  "repository": "https://github.com/browserify/resolve",
   "direct": false,
   "native": false,
   "licenseFiles": [
