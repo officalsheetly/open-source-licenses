@@ -1,0 +1,5 @@
+jimp-compact 0.16.1
+License: MIT
+Source: https://github.com/nuxt-community/jimp-compact
+
+This package ships no licence file. Its package.json declares the licence "MIT"; see https://github.com/nuxt-community/jimp-compact.

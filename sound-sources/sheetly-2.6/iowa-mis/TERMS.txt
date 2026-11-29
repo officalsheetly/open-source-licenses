@@ -1,0 +1,6 @@
+University of Iowa Musical Instrument Samples (MIS), Electronic Music Studios, University of Iowa
+Terms as published on https://theremin.music.uiowa.edu/MIS.html (read 2026-11-29):
+
+==============================================================================
+
+The University of Iowa Musical Instrument Samples (MIS) are created by Lawrence Fritts, Director of the Electronic Music Studios and Professor of Composition at the University of Iowa. Since 1997, these recordings have been freely available on this website and may be downloaded and used for any projects, without restrictions. These are used by musicians, application developers, teachers, students, and researchers. These have been used in over 270 published research articles and books.

@@ -1,0 +1,5 @@
+@yarnpkg/lockfile 1.1.0
+License: BSD-2-Clause
+Source: https://github.com/yarnpkg/yarn/blob/master/packages/lockfile
+
+This package ships no licence file. Its package.json declares the licence "BSD-2-Clause"; see https://github.com/yarnpkg/yarn/blob/master/packages/lockfile.

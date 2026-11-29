@@ -1,0 +1,5 @@
+react-native-skia-apple-ios 154.0.0
+License: MIT
+Source: https://github.com/wcandillon/react-native-skia-binaries
+
+This package ships no licence file. Its package.json declares the licence "MIT"; see https://github.com/wcandillon/react-native-skia-binaries.

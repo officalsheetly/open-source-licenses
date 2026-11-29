@@ -1,0 +1,5 @@
+jsonify 0.0.1
+License: Public Domain
+Source: https://github.com/ljharb/jsonify
+
+This package ships no licence file. Its package.json declares the licence "Public Domain"; see https://github.com/ljharb/jsonify.

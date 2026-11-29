@@ -1,0 +1,29 @@
+Sheetly's PDF engraver: MuseScore Studio 4.7.7 engraving compiled to WebAssembly
+(webmscore.lib.js, webmscore.lib.wasm, webmscore.lib.data in this folder). index.html is the empty page the
+app loads them into.
+
+Licence: GNU General Public License, version 3 (COPYING.txt in this folder: MuseScore's notice + the full GPL-3 text).
+This program comes with ABSOLUTELY NO WARRANTY; it is free software, and you may redistribute it under the terms
+of the GPL-3. MuseScore: Copyright (C) 1999-2026 MuseScore Limited and others, https://github.com/musescore/MuseScore.
+Qt 6.10.2 (statically linked, used here under the GPL-3): https://download.qt.io/archive/qt/6.10/6.10.2/single/
+
+Fonts inside webmscore.lib.data, each under its own licence (files in this folder):
+  Leland, Leland Text   SIL Open Font License 1.1   LICENSE-Leland.txt
+  Edwin                 SIL Open Font License 1.1   LICENSE-Edwin.txt
+  Bravura, Bravura Text SIL Open Font License 1.1   LICENSE-Bravura.txt
+  DejaVu Sans           Bitstream Vera / Arev / DejaVu licence   LICENSE-DejaVu.txt
+
+Corresponding source: https://github.com/officalsheetly/sheetly-mscore-engine
+  - webmscore/: the exact source tree these files were built from (webmscore commit
+    7414586f43f8068a94b6059dc6cf2049336491db: MuseScore v4.7.7 with the webmscore WebAssembly layer, submodules
+    included)
+  - tools/mscore-wasm/patches/0001-sheetly-engrave.patch: our changes
+  - tools/: the build (Dockerfile + build.sh: emscripten 4.0.7, Qt 6.10.2 wasm_singlethread)
+  - style/sheetly-a4.mss: the page style the app engraves with
+  - app/engine-page.js: the script the app runs in the engine's page to drive it (GPL-3 like the engine)
+  Questions or a copy of the source on request: hello@trysheetly.com
+
+sha256
+5fcb9b6ff4fef3e4d32e3bbdb58faf0c2c2d21c00392341afedac54bd9fbdced  webmscore.lib.js
+fca6c6ddc7e5bb3d08474d403bec6ce31b0d8715a4d020c75179420cbaa16cec  webmscore.lib.wasm
+c4a3052a54c91e585175721c87d1ee6a830a11c1397c3dccd9db3f77f401e0e4  webmscore.lib.data
