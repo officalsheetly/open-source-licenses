@@ -1,4 +1,8 @@
-# Open-source licences in Sheetly
+<p align="center">
+  <img src="assets/sheetly-icon.png" alt="Sheetly" width="96" height="96">
+</p>
+
+<h1 align="center">Open-source licences in Sheetly</h1>
 
 Sheetly is an iPhone and iPad app that reads sheet music, plays it back and helps you practise. It is built on a
 lot of open-source software, fonts and freely licensed recordings. This repository lists every one of them with its
