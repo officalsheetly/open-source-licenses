@@ -1,12 +1,8 @@
-<p align="center">
-  <img src="assets/sheetly-icon.png" alt="Sheetly" width="96" height="96">
-</p>
-
-<h1 align="center">Open-source licences in Sheetly</h1>
+# Open-source licences in Sheetly
 
 Sheetly is an iPhone and iPad app that reads sheet music, plays it back and helps you practise. It is built on a
 lot of open-source software, fonts and freely licensed recordings. This repository lists every one of them with its
-full licence text, collects the credits those licences ask for, and points to the source code the GNU GPL asks for.
+full licence text and collects the credits those licences ask for.
 
 In the app, **Settings → Help & legal → Open-source licences** opens this page.
 
@@ -25,21 +21,21 @@ In the app, **Settings → Help & legal → Open-source licences** opens this pa
 | [music-engine](music-engine/README.md) | Drawing the sheet (OpenSheetMusicDisplay, VexFlow), reading imported PDFs (pdf.js), the fallback synthesizer (SpessaSynth) | BSD-3-Clause, MIT, Apache-2.0 |
 | [sound-engine](sound-engine/README.md) | sfizz, the sampler that plays every instrument, and the libraries inside it | BSD-2-Clause and others |
 | [sound-sources](sound-sources/README.md) | The recordings the instruments are made from | CC BY 3.0, CC0, University of Iowa terms, GeneralUser GS licence, MIT, public domain |
-| [pdf-engine](pdf-engine/README.md) | MuseScore Studio 4.7.7 engraving, which lays out the PDFs you export | **GPL-3.0**, source in [sheetly-mscore-engine](https://github.com/officalsheetly/sheetly-mscore-engine) |
 | [fonts](fonts/README.md) | Sheetly's typefaces and the open fonts they are built on | SIL Open Font License 1.1 |
 
 [NOTICE.md](NOTICE.md) collects the credits, copyright lines and notices these licences ask for.
+
+The PDF engine (MuseScore Studio 4.7.7, GPL-3.0) has its own repository with its licence and complete source: [sheetly-mscore-engine](https://github.com/officalsheetly/sheetly-mscore-engine).
 
 ## Not covered here
 
 - Sheetly's own code, its mascot, icons, artwork and the Sheetly Logo typeface belong to Sheetly and are not open source.
 - The scanner and the practice coach run on Sheetly's servers. They are not part of the app you install.
-- Music you scan, import or write is yours. A PDF you export from Sheetly is not covered by the PDF engine's GPL
-  (see [pdf-engine](pdf-engine/README.md#your-pdfs)).
+- Music you scan, import or write is yours. A PDF you export from Sheetly is not covered by the PDF engine's GPL.
 
 ## Kept up to date
 
-The lists in `app-libraries/` and `native/`, the PDF engine's licence files and the block at the top of this page
+The lists in `app-libraries/` and `native/` and the block at the top of this page
 are regenerated from the app's own dependency tree for every release, and the app's test suite fails when what the
 app ships and what this page lists drift apart.
 

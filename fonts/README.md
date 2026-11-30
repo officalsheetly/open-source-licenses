@@ -12,5 +12,4 @@ Sheetly Text, Sheetly Round and Sheetly Count are Modified Versions under the SI
 licensed under the OFL 1.1 too: you may use, study, modify and redistribute them under its terms, but not sell
 them on their own. Japanese, Korean and Chinese text is drawn in the iPhone's system font.
 
-The fonts inside the PDF engine (Leland, Edwin, Bravura, DejaVu Sans) are listed in
-[pdf-engine](../pdf-engine/README.md#fonts-inside-the-engine).
+The fonts inside the PDF engine are listed in [sheetly-mscore-engine](https://github.com/officalsheetly/sheetly-mscore-engine).

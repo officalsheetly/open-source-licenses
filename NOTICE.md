@@ -37,14 +37,8 @@ it are listed with their licences in [sound-engine](sound-engine/README.md).
 
 ## PDF engine
 
-MuseScore Studio, free and open source music notation software.
-Copyright (C) 1999-2026 MuseScore Limited and others.
-This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public
-License version 3 as published by the Free Software Foundation. It comes with ABSOLUTELY NO WARRANTY.
-Source: https://github.com/officalsheetly/sheetly-mscore-engine (see [pdf-engine](pdf-engine/README.md)).
-
-webmscore: Copyright LibreScore and contributors, GPL-3.0. Qt 6.10.2: Copyright The Qt Company Ltd. and other
-contributors, used under the GPL-3.0.
+MuseScore Studio 4.7.7, Copyright (C) 1999-2026 MuseScore Limited and others, GPL-3.0: licence, notices and
+complete source in [sheetly-mscore-engine](https://github.com/officalsheetly/sheetly-mscore-engine).
 
 ## Fonts
 
@@ -52,7 +46,6 @@ contributors, used under the GPL-3.0.
 - Sheetly Round: based on Nunito, Copyright 2014 The Nunito Project Authors (https://github.com/googlefonts/nunito). SIL OFL 1.1.
 - Sheetly Count: based on Playfair Display, Copyright 2017 The Playfair Display Project Authors (https://github.com/clauseggers/Playfair-Display), with Reserved Font Name "Playfair Display". SIL OFL 1.1.
 - Fredoka: Copyright 2016 The Fredoka Project Authors (https://github.com/hafontia/Fredoka-One). SIL OFL 1.1.
-- In the PDF engine: Leland and Leland Text, Edwin (MuseScore Limited), Bravura and Bravura Text (Steinberg Media Technologies GmbH), all SIL OFL 1.1; DejaVu Sans (Bitstream Vera, Arev and DejaVu licence).
 
 ## Software under the Apache License 2.0
 
