@@ -2,7 +2,7 @@
 
 When you export a score as a PDF, Sheetly lays out the pages with the engraving engine of
 **MuseScore Studio 4.7.7**, compiled to WebAssembly through [webmscore](https://github.com/crespinl/webmscore).
-Sheetly 2.5.6 and later carry the engine inside the app, in the folder `mscore-4.7.7-s1` of the app bundle:
+Sheetly 3.0 and later carry the engine inside the app, in the folder `mscore-4.7.7-s1` of the app bundle:
 
 | File | sha256 |
 | --- | --- |
@@ -28,7 +28,7 @@ modify it under the terms of the GPL-3.
 The complete corresponding source of the engine in the app is public:
 
 **https://github.com/officalsheetly/sheetly-mscore-engine**
-(the release in Sheetly 2.5.6: commit
+(the release in Sheetly 3.0: commit
 [`1f7671ee`](https://github.com/officalsheetly/sheetly-mscore-engine/tree/1f7671eec7f878d0463ea6a54b359af4ad2061b6))
 
 | In that repository | What it is |
