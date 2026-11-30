@@ -1,6 +1,6 @@
 # App libraries
 
-Every npm package in the Sheetly app's production dependency tree: **683 packages** (58 the app depends on directly, the rest pulled in by them).
+Every npm package in the Sheetly app's production dependency tree: **690 packages** (59 the app depends on directly, the rest pulled in by them).
 The list is a superset of what ends up on your phone: it also holds the build tools (Babel, Metro, the Expo CLI and
 their helpers) that run when the app is built and never ship. Packages marked **iOS** carry native code that is compiled into the app.
 
@@ -13,7 +13,7 @@ Generated from the app's `package-lock.json` by `scripts/oss-licenses/generate.m
 
 | Licence | Packages |
 | --- | ---: |
-| MIT | 581 |
+| MIT | 588 |
 | ISC | 33 |
 | BSD-2-Clause | 13 |
 | BSD-3-Clause | 13 |
@@ -346,6 +346,10 @@ Where a package offers a choice (for example `MIT OR GPL-3.0-or-later` for JSZip
 | [expo-clipboard](https://github.com/expo/expo) | 58.0.4 | [MIT](licenses/expo-clipboard@58.0.4.txt) | Copyright (c) 2015-present 650 Industries, Inc. (aka Expo) | direct, iOS |
 | [expo-constants](https://github.com/expo/expo) | 58.0.13 | [MIT](licenses/expo-constants@58.0.13.txt) | Copyright (c) 2015-present 650 Industries, Inc. (aka Expo) | direct, iOS |
 | [expo-crypto](https://github.com/expo/expo) | 58.0.7 | [MIT](licenses/expo-crypto@58.0.7.txt) | Copyright (c) 2015-present 650 Industries, Inc. (aka Expo) | direct, iOS |
+| [expo-dev-client](https://github.com/expo/expo) | 58.0.15 | [MIT](licenses/expo-dev-client@58.0.15.txt) | Copyright (c) 2015-present 650 Industries, Inc. (aka Expo) | direct, iOS |
+| [expo-dev-launcher](https://github.com/expo/expo) | 58.0.21 | [MIT](licenses/expo-dev-launcher@58.0.21.txt) | Copyright (c) 2015-present 650 Industries, Inc. (aka Expo) | iOS |
+| [expo-dev-menu](https://github.com/expo/expo) | 58.0.13 | [MIT](licenses/expo-dev-menu@58.0.13.txt) | Copyright (c) 2015-present 650 Industries, Inc. (aka Expo) | iOS |
+| [expo-dev-menu-interface](https://github.com/expo/expo) | 58.0.2 | [MIT](licenses/expo-dev-menu-interface@58.0.2.txt) | Copyright (c) 2015-present 650 Industries, Inc. (aka Expo) | iOS |
 | [expo-device](https://github.com/expo/expo) | 58.0.5 | [MIT](licenses/expo-device@58.0.5.txt) | Copyright (c) 2015-present 650 Industries, Inc. (aka Expo) | direct, iOS |
 | [expo-document-picker](https://github.com/expo/expo) | 58.0.4 | [MIT](licenses/expo-document-picker@58.0.4.txt) | Copyright (c) 2015-present 650 Industries, Inc. (aka Expo) | direct, iOS |
 | [expo-file-system](https://github.com/expo/expo) | 58.0.11 | [MIT](licenses/expo-file-system@58.0.11.txt) | Copyright (c) 2015-present 650 Industries, Inc. (aka Expo) | direct, iOS |
@@ -356,10 +360,12 @@ Where a package offers a choice (for example `MIT OR GPL-3.0-or-later` for JSZip
 | [expo-image-loader](https://github.com/expo/expo) | 58.0.3 | [MIT](licenses/expo-image-loader@58.0.3.txt) | Copyright (c) 2015-present 650 Industries, Inc. (aka Expo) |  |
 | [expo-image-manipulator](https://github.com/expo/expo) | 58.0.15 | [MIT](licenses/expo-image-manipulator@58.0.15.txt) | Copyright (c) 2015-present 650 Industries, Inc. (aka Expo) | direct, iOS |
 | [expo-image-picker](https://github.com/expo/expo) | 58.0.10 | [MIT](licenses/expo-image-picker@58.0.10.txt) | Copyright (c) 2015-present 650 Industries, Inc. (aka Expo) | direct, iOS |
+| [expo-json-utils](https://github.com/expo/expo) | 58.0.1 | [MIT](licenses/expo-json-utils@58.0.1.txt) | Copyright (c) 2015-present 650 Industries, Inc. (aka Expo) | iOS |
 | [expo-keep-awake](https://github.com/expo/expo) | 58.0.3 | [MIT](licenses/expo-keep-awake@58.0.3.txt) | Copyright (c) 2015-present 650 Industries, Inc. (aka Expo) | direct, iOS |
 | [expo-linear-gradient](https://github.com/expo/expo) | 58.0.3 | [MIT](licenses/expo-linear-gradient@58.0.3.txt) | Copyright (c) 2015-present 650 Industries, Inc. (aka Expo) | direct, iOS |
 | [expo-linking](https://github.com/expo/expo) | 58.0.14 | [MIT](licenses/expo-linking@58.0.14.txt) | Copyright (c) 2015-present 650 Industries, Inc. (aka Expo) | iOS |
 | [expo-localization](https://github.com/expo/expo) | 58.0.5 | [MIT](licenses/expo-localization@58.0.5.txt) | Copyright (c) 2015-present 650 Industries, Inc. (aka Expo) | direct, iOS |
+| [expo-manifests](https://github.com/expo/expo) | 58.0.1 | [MIT](licenses/expo-manifests@58.0.1.txt) | Copyright (c) 2015-present 650 Industries, Inc. (aka Expo) | iOS |
 | [expo-modules-autolinking](https://github.com/expo/expo) | 58.0.15 | [MIT](licenses/expo-modules-autolinking@58.0.15.txt) | Copyright (c) 2015-present 650 Industries, Inc. (aka Expo) |  |
 | [expo-modules-cli](https://github.com/expo/expo) | 0.3.2 | [MIT](licenses/expo-modules-cli@0.3.2.txt) | Copyright (c) 2015-present 650 Industries, Inc. (aka Expo) |  |
 | [expo-modules-core](https://github.com/expo/expo) | 58.0.26 | [MIT](licenses/expo-modules-core@58.0.26.txt) | Copyright (c) 2015-present 650 Industries, Inc. (aka Expo) | iOS |
@@ -374,6 +380,7 @@ Where a package offers a choice (for example `MIT OR GPL-3.0-or-later` for JSZip
 | [expo-splash-screen](https://github.com/expo/expo) | 58.0.11 | [MIT](licenses/expo-splash-screen@58.0.11.txt) | Copyright (c) 2015-present 650 Industries, Inc. (aka Expo) | direct, iOS |
 | [expo-status-bar](https://github.com/expo/expo) | 58.0.4 | [MIT](licenses/expo-status-bar@58.0.4.txt) | Copyright (c) 2015-present 650 Industries, Inc. (aka Expo) | direct, iOS |
 | [expo-store-review](https://github.com/expo/expo) | 58.0.2 | [MIT](licenses/expo-store-review@58.0.2.txt) | Copyright (c) 2015-present 650 Industries, Inc. (aka Expo) | direct, iOS |
+| [expo-updates-interface](https://github.com/expo/expo) | 58.0.1 | [MIT](licenses/expo-updates-interface@58.0.1.txt) | Copyright (c) 2015-present 650 Industries, Inc. (aka Expo) | iOS |
 | [expo-web-browser](https://github.com/expo/expo) | 58.0.6 | [MIT](licenses/expo-web-browser@58.0.6.txt) | Copyright (c) 2015-present 650 Industries, Inc. (aka Expo) | direct, iOS |
 | [exponential-backoff](https://github.com/coveooss/exponential-backoff) | 3.1.3 | [Apache-2.0](licenses/exponential-backoff@3.1.3.txt) | copyright license to reproduce, prepare Derivative Works of,; (c) You must retain, in the Source form of any Derivative Works; Copyright 2019 Coveo Solutions Inc |  |
 | [fast-deep-equal](https://github.com/epoberezkin/fast-deep-equal) | 3.1.3 | [MIT](licenses/fast-deep-equal@3.1.3.txt) | Copyright (c) 2017 Evgeny Poberezkin |  |

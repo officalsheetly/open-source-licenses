@@ -11,9 +11,9 @@ full licence text, collects the credits those licences ask for, and points to th
 In the app, **Settings → Help & legal → Open-source licences** opens this page.
 
 <!-- counts:start (scripts/oss-licenses/generate.mjs writes this block) -->
-- App libraries: **683** npm packages (58 direct, 47 with iOS native code)
+- App libraries: **690** npm packages (59 direct, 54 with iOS native code)
 - Native iOS libraries from CocoaPods: **20**
-- Generated 2026-11-29 for Sheetly 3.0
+- Generated 2026-11-30 for Sheetly 3.0
 <!-- counts:end -->
 
 ## What is in here

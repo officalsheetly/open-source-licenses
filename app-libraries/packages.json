@@ -4622,6 +4622,66 @@
   "licenseText": "licenses/expo-crypto@58.0.7.txt"
  },
  {
+  "name": "expo-dev-client",
+  "version": "58.0.15",
+  "license": "MIT",
+  "copyright": [
+   "Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)"
+  ],
+  "repository": "https://github.com/expo/expo",
+  "direct": true,
+  "native": true,
+  "licenseFiles": [
+   "LICENSE"
+  ],
+  "licenseText": "licenses/expo-dev-client@58.0.15.txt"
+ },
+ {
+  "name": "expo-dev-launcher",
+  "version": "58.0.21",
+  "license": "MIT",
+  "copyright": [
+   "Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)"
+  ],
+  "repository": "https://github.com/expo/expo",
+  "direct": false,
+  "native": true,
+  "licenseFiles": [
+   "LICENSE"
+  ],
+  "licenseText": "licenses/expo-dev-launcher@58.0.21.txt"
+ },
+ {
+  "name": "expo-dev-menu",
+  "version": "58.0.13",
+  "license": "MIT",
+  "copyright": [
+   "Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)"
+  ],
+  "repository": "https://github.com/expo/expo",
+  "direct": false,
+  "native": true,
+  "licenseFiles": [
+   "LICENSE"
+  ],
+  "licenseText": "licenses/expo-dev-menu@58.0.13.txt"
+ },
+ {
+  "name": "expo-dev-menu-interface",
+  "version": "58.0.2",
+  "license": "MIT",
+  "copyright": [
+   "Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)"
+  ],
+  "repository": "https://github.com/expo/expo",
+  "direct": false,
+  "native": true,
+  "licenseFiles": [
+   "LICENSE"
+  ],
+  "licenseText": "licenses/expo-dev-menu-interface@58.0.2.txt"
+ },
+ {
   "name": "expo-device",
   "version": "58.0.5",
   "license": "MIT",
@@ -4772,6 +4832,21 @@
   "licenseText": "licenses/expo-image-picker@58.0.10.txt"
  },
  {
+  "name": "expo-json-utils",
+  "version": "58.0.1",
+  "license": "MIT",
+  "copyright": [
+   "Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)"
+  ],
+  "repository": "https://github.com/expo/expo",
+  "direct": false,
+  "native": true,
+  "licenseFiles": [
+   "LICENSE"
+  ],
+  "licenseText": "licenses/expo-json-utils@58.0.1.txt"
+ },
+ {
   "name": "expo-keep-awake",
   "version": "58.0.3",
   "license": "MIT",
@@ -4830,6 +4905,21 @@
    "LICENSE"
   ],
   "licenseText": "licenses/expo-localization@58.0.5.txt"
+ },
+ {
+  "name": "expo-manifests",
+  "version": "58.0.1",
+  "license": "MIT",
+  "copyright": [
+   "Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)"
+  ],
+  "repository": "https://github.com/expo/expo",
+  "direct": false,
+  "native": true,
+  "licenseFiles": [
+   "LICENSE"
+  ],
+  "licenseText": "licenses/expo-manifests@58.0.1.txt"
  },
  {
   "name": "expo-modules-autolinking",
@@ -5040,6 +5130,21 @@
    "LICENSE"
   ],
   "licenseText": "licenses/expo-store-review@58.0.2.txt"
+ },
+ {
+  "name": "expo-updates-interface",
+  "version": "58.0.1",
+  "license": "MIT",
+  "copyright": [
+   "Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)"
+  ],
+  "repository": "https://github.com/expo/expo",
+  "direct": false,
+  "native": true,
+  "licenseFiles": [
+   "LICENSE"
+  ],
+  "licenseText": "licenses/expo-updates-interface@58.0.1.txt"
  },
  {
   "name": "expo-web-browser",
