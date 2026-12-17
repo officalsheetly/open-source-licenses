@@ -1,6 +1,6 @@
 # App libraries
 
-Every npm package in the Sheetly app's production dependency tree: **690 packages** (59 the app depends on directly, the rest pulled in by them).
+Every npm package in the Sheetly app's production dependency tree: **695 packages** (62 the app depends on directly, the rest pulled in by them).
 The list is a superset of what ends up on your phone: it also holds the build tools (Babel, Metro, the Expo CLI and
 their helpers) that run when the app is built and never ship. Packages marked **iOS** carry native code that is compiled into the app.
 
@@ -13,7 +13,7 @@ Generated from the app's `package-lock.json` by `scripts/oss-licenses/generate.m
 
 | Licence | Packages |
 | --- | ---: |
-| MIT | 588 |
+| MIT | 593 |
 | ISC | 33 |
 | BSD-2-Clause | 13 |
 | BSD-3-Clause | 13 |
@@ -147,7 +147,7 @@ Where a package offers a choice (for example `MIT OR GPL-3.0-or-later` for JSZip
 | [@expo/require-utils](https://github.com/expo/expo) | 55.0.8 | [MIT](licenses/expo__require-utils@55.0.8.txt) | Copyright (c) 2025-present 650 Industries, Inc. (aka Expo) |  |
 | [@expo/require-utils](https://github.com/expo/expo) | 58.0.4 | [MIT](licenses/expo__require-utils@58.0.4.txt) | Copyright (c) 2025-present 650 Industries, Inc. (aka Expo) |  |
 | [@expo/router-server](https://github.com/expo/expo) | 58.0.17 | [MIT](licenses/expo__router-server@58.0.17.txt) | Copyright (c) 2015-present 650 Industries, Inc. (aka Expo) |  |
-| [@expo/schema-utils](https://github.com/expo/expo) | 58.0.2 | [MIT](licenses/expo__schema-utils@58.0.2.txt) | Copyright (c) 2025-present 650 Industries, Inc. (aka Expo) |  |
+| [@expo/schema-utils](https://github.com/expo/expo) | 58.0.3 | [MIT](licenses/expo__schema-utils@58.0.3.txt) | Copyright (c) 2025-present 650 Industries, Inc. (aka Expo) |  |
 | @expo/sdk-runtime-versions | 1.0.1 | [MIT](licenses/expo__sdk-runtime-versions@1.0.1.txt) | Copyright (c) 2025-present 650 Industries, Inc. (aka Expo) |  |
 | [@expo/spawn-async](https://github.com/expo/spawn-async) | 1.8.0 | [MIT](licenses/expo__spawn-async@1.8.0.txt) | Copyright (c) 2015 650 Industries |  |
 | [@expo/sudo-prompt](https://github.com/expo/sudo-prompt) | 9.3.2 | [MIT](licenses/expo__sudo-prompt@9.3.2.txt) | Copyright (c) 2015 Joran Dirk Greef |  |
@@ -237,6 +237,7 @@ Where a package offers a choice (for example `MIT OR GPL-3.0-or-later` for JSZip
 | [arg](https://github.com/vercel/arg) | 5.0.2 | [MIT](licenses/arg@5.0.2.txt) | Copyright (c) 2021 Vercel, Inc |  |
 | [argparse](https://github.com/nodeca/argparse) | 2.0.1 | [Python-2.0](licenses/argparse@2.0.1.txt) | Copyright (c) 1991 - 1995, Stichting Mathematisch Centrum Amsterdam, |  |
 | [asap](https://github.com/kriskowal/asap) | 2.0.6 | [MIT](licenses/asap@2.0.6.txt) | Copyright 2009–2014 Contributors. All rights reserved |  |
+| [await-lock](https://github.com/ide/await-lock) | 2.2.2 | [MIT](licenses/await-lock@2.2.2.txt) | Copyright (c) 2015-present James Ide |  |
 | [babel-plugin-polyfill-corejs2](https://github.com/babel/babel-polyfills) | 0.4.17 | [MIT](licenses/babel-plugin-polyfill-corejs2@0.4.17.txt) | Copyright (c) 2014-present Nicolò Ribaudo and other contributors |  |
 | [babel-plugin-polyfill-corejs3](https://github.com/babel/babel-polyfills) | 0.13.0 | [MIT](licenses/babel-plugin-polyfill-corejs3@0.13.0.txt) | Copyright (c) 2014-present Nicolò Ribaudo and other contributors |  |
 | [babel-plugin-polyfill-regenerator](https://github.com/babel/babel-polyfills) | 0.6.8 | [MIT](licenses/babel-plugin-polyfill-regenerator@0.6.8.txt) | Copyright (c) 2014-present Nicolò Ribaudo and other contributors |  |
@@ -378,6 +379,7 @@ Where a package offers a choice (for example `MIT OR GPL-3.0-or-later` for JSZip
 | [expo-server](https://github.com/expo/expo) | 58.0.6 | [MIT](licenses/expo-server@58.0.6.txt) | Copyright (c) 2015-present 650 Industries, Inc. (aka Expo) |  |
 | [expo-sharing](https://github.com/expo/expo) | 58.0.20 | [MIT](licenses/expo-sharing@58.0.20.txt) | Copyright (c) 2015-present 650 Industries, Inc. (aka Expo) | direct, iOS |
 | [expo-splash-screen](https://github.com/expo/expo) | 58.0.11 | [MIT](licenses/expo-splash-screen@58.0.11.txt) | Copyright (c) 2015-present 650 Industries, Inc. (aka Expo) | direct, iOS |
+| [expo-sqlite](https://github.com/expo/expo) | 58.0.14 | [MIT](licenses/expo-sqlite@58.0.14.txt) | Copyright (c) 2015-present 650 Industries, Inc. (aka Expo) | direct, iOS |
 | [expo-status-bar](https://github.com/expo/expo) | 58.0.4 | [MIT](licenses/expo-status-bar@58.0.4.txt) | Copyright (c) 2015-present 650 Industries, Inc. (aka Expo) | direct, iOS |
 | [expo-store-review](https://github.com/expo/expo) | 58.0.2 | [MIT](licenses/expo-store-review@58.0.2.txt) | Copyright (c) 2015-present 650 Industries, Inc. (aka Expo) | direct, iOS |
 | [expo-updates-interface](https://github.com/expo/expo) | 58.0.1 | [MIT](licenses/expo-updates-interface@58.0.1.txt) | Copyright (c) 2015-present 650 Industries, Inc. (aka Expo) | iOS |
@@ -522,6 +524,7 @@ Where a package offers a choice (for example `MIT OR GPL-3.0-or-later` for JSZip
 | [negotiator](https://github.com/jshttp/negotiator) | 0.6.3 | [MIT](licenses/negotiator@0.6.3.txt) | Copyright (c) 2012-2014 Federico Romero; Copyright (c) 2012-2014 Isaac Z. Schlueter; Copyright (c) 2014-2015 Douglas Christopher Wilson |  |
 | [negotiator](https://github.com/jshttp/negotiator) | 0.6.4 | [MIT](licenses/negotiator@0.6.4.txt) | Copyright (c) 2012-2014 Federico Romero; Copyright (c) 2012-2014 Isaac Z. Schlueter; Copyright (c) 2014-2015 Douglas Christopher Wilson |  |
 | [negotiator](https://github.com/jshttp/negotiator) | 1.0.0 | [MIT](licenses/negotiator@1.0.0.txt) | Copyright (c) 2012-2014 Federico Romero; Copyright (c) 2012-2014 Isaac Z. Schlueter; Copyright (c) 2014-2015 Douglas Christopher Wilson |  |
+| [nitro-core](https://github.com/margelo/nitro) | 0.37.2 | [MIT](licenses/nitro-core@0.37.2.txt) | Copyright (c) 2024 Marc Rousavy |  |
 | [node-abi](https://github.com/electron/node-abi) | 3.92.0 | [MIT](licenses/node-abi@3.92.0.txt) | Copyright (c) 2016 Lukas Geiger |  |
 | [node-fetch](https://github.com/bitinn/node-fetch) | 2.7.0 | [MIT](licenses/node-fetch@2.7.0.txt) | Copyright (c) 2016 David Frank |  |
 | [node-forge](https://github.com/digitalbazaar/forge) | 1.4.0 | [(BSD-3-Clause OR GPL-2.0)](licenses/node-forge@1.4.0.txt) | Copyright (c) 2010, Digital Bazaar, Inc; Copyright (C) 1989, 1991 Free Software Foundation, Inc |  |
@@ -582,6 +585,8 @@ Where a package offers a choice (for example `MIT OR GPL-3.0-or-later` for JSZip
 | [react-native](https://github.com/react/react-native) | 0.88.0 | [MIT](licenses/react-native@0.88.0.txt) | Copyright (c) Meta Platforms, Inc. and affiliates | direct, iOS |
 | [react-native-gesture-handler](https://github.com/software-mansion/react-native-gesture-handler) | 3.3.0 | [MIT](licenses/react-native-gesture-handler@3.3.0.txt) | Copyright (c) 2016 Software Mansion <swmansion.com> | direct, iOS |
 | [react-native-is-edge-to-edge](https://github.com/zoontek/react-native-edge-to-edge) | 1.3.1 | [MIT](licenses/react-native-is-edge-to-edge@1.3.1.txt) | Copyright (c) 2024 Mathieu Acthernoene |  |
+| [react-native-mmkv](https://github.com/mrousavy/react-native-mmkv) | 4.3.2 | [MIT](licenses/react-native-mmkv@4.3.2.txt) | Marc Rousavy (https://github.com/mrousavy) | direct, iOS |
+| [react-native-nitro-modules](https://github.com/margelo/nitro) | 0.37.2 | [MIT](licenses/react-native-nitro-modules@0.37.2.txt) | Copyright (c) 2024 Marc Rousavy | direct, iOS |
 | [react-native-purchases](https://github.com/revenuecat/react-native-purchases) | 10.9.0 | [MIT](licenses/react-native-purchases@10.9.0.txt) | Copyright (c) 2023 RevenueCat | direct, iOS |
 | [react-native-purchases-ui](https://github.com/revenuecat/react-native-purchases) | 10.9.0 | [MIT](licenses/react-native-purchases-ui@10.9.0.txt) | Copyright (c) 2023 RevenueCat | direct, iOS |
 | [react-native-reanimated](https://github.com/software-mansion/react-native-reanimated) | 4.7.1 | [MIT](licenses/react-native-reanimated@4.7.1.txt) | Copyright (c) 2016 Software Mansion <swmansion.com> | direct, iOS |

@@ -1615,7 +1615,7 @@
  },
  {
   "name": "@expo/schema-utils",
-  "version": "58.0.2",
+  "version": "58.0.3",
   "license": "MIT",
   "copyright": [
    "Copyright (c) 2025-present 650 Industries, Inc. (aka Expo)"
@@ -1626,7 +1626,7 @@
   "licenseFiles": [
    "LICENSE"
   ],
-  "licenseText": "licenses/expo__schema-utils@58.0.2.txt"
+  "licenseText": "licenses/expo__schema-utils@58.0.3.txt"
  },
  {
   "name": "@expo/sdk-runtime-versions",
@@ -2969,6 +2969,21 @@
    "LICENSE.md"
   ],
   "licenseText": "licenses/asap@2.0.6.txt"
+ },
+ {
+  "name": "await-lock",
+  "version": "2.2.2",
+  "license": "MIT",
+  "copyright": [
+   "Copyright (c) 2015-present James Ide"
+  ],
+  "repository": "https://github.com/ide/await-lock",
+  "direct": false,
+  "native": false,
+  "licenseFiles": [
+   "LICENSE"
+  ],
+  "licenseText": "licenses/await-lock@2.2.2.txt"
  },
  {
   "name": "babel-plugin-polyfill-corejs2",
@@ -5100,6 +5115,21 @@
    "LICENSE"
   ],
   "licenseText": "licenses/expo-splash-screen@58.0.11.txt"
+ },
+ {
+  "name": "expo-sqlite",
+  "version": "58.0.14",
+  "license": "MIT",
+  "copyright": [
+   "Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)"
+  ],
+  "repository": "https://github.com/expo/expo",
+  "direct": true,
+  "native": true,
+  "licenseFiles": [
+   "LICENSE"
+  ],
+  "licenseText": "licenses/expo-sqlite@58.0.14.txt"
  },
  {
   "name": "expo-status-bar",
@@ -7285,6 +7315,21 @@
   "licenseText": "licenses/negotiator@1.0.0.txt"
  },
  {
+  "name": "nitro-core",
+  "version": "0.37.2",
+  "license": "MIT",
+  "copyright": [
+   "Copyright (c) 2024 Marc Rousavy"
+  ],
+  "repository": "https://github.com/margelo/nitro",
+  "direct": false,
+  "native": false,
+  "licenseFiles": [
+   "LICENSE"
+  ],
+  "licenseText": "licenses/nitro-core@0.37.2.txt"
+ },
+ {
   "name": "node-abi",
   "version": "3.92.0",
   "license": "MIT",
@@ -8199,6 +8244,36 @@
    "LICENSE"
   ],
   "licenseText": "licenses/react-native-is-edge-to-edge@1.3.1.txt"
+ },
+ {
+  "name": "react-native-mmkv",
+  "version": "4.3.2",
+  "license": "MIT",
+  "copyright": [
+   "Marc Rousavy (https://github.com/mrousavy)"
+  ],
+  "repository": "https://github.com/mrousavy/react-native-mmkv",
+  "direct": true,
+  "native": true,
+  "licenseFiles": [
+   "standard MIT text (this package ships no licence file; its package.json declares MIT, copyright holder from the package)"
+  ],
+  "licenseText": "licenses/react-native-mmkv@4.3.2.txt"
+ },
+ {
+  "name": "react-native-nitro-modules",
+  "version": "0.37.2",
+  "license": "MIT",
+  "copyright": [
+   "Copyright (c) 2024 Marc Rousavy"
+  ],
+  "repository": "https://github.com/margelo/nitro",
+  "direct": true,
+  "native": true,
+  "licenseFiles": [
+   "LICENSE"
+  ],
+  "licenseText": "licenses/react-native-nitro-modules@0.37.2.txt"
  },
  {
   "name": "react-native-purchases",
